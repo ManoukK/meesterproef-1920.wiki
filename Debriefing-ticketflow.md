@@ -28,9 +28,9 @@ Wij werken op github samen in 1 repo en hebben veel contact via discord en slack
 Wij willen een ticketflow opleveren die geheel is en toegankelijk is voor iedereen. Wij willen nieuwe/betere features toepassen zodat elk onderdeel binnen de ticketflow toegankelijk wordt. Uiteindelijk is het ons doel dan ook dat Q42 en het rijksmuseum hier nieuwe inzichten uit kunnen halen en deze te gebruiken. 
 
 ### Contactpersonen:
-Johan Huijkman: johan@q42.nl 
-Lisa Klein: lisa@q42.nl
-Wouter van Drunen: wouter@q42.nl 
+- Johan Huijkman: johan@q42.nl 
+- Lisa Klein: lisa@q42.nl
+- Wouter van Drunen: wouter@q42.nl 
 
 ### Debriefing presentatie
 https://docs.google.com/presentation/d/1rhxgCs-4tJe0IvmQbdUTolULDeQaAlo0ushD4pV00qE/edit?usp=sharing 
