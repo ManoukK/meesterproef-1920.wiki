@@ -1,8 +1,18 @@
 #### Maandag 17 mei
-- Kennismaking met de opdrachtgever en de debriefing.
+- Kennismaking met de opdrachtgever en de briefing.
 - Project environment opzet gemaakt met z'n drieën. 
-- Briefing gemaakt van de debriefing 
+- Debriefing gemaakt van de briefing. Dat hebben we eerst individueel gedaan en aan de hand van onze drie debriefingen hebben we een presentatie gemaakt voor de opdrachtgever. 
 
 #### Dinsdag 18 mei
+- Presentatie gehouden over de debriefing aan de opdrachtgever.
+- Zelf heb ik een screen reader en toetsenbord onderzoek gedaan naar de huidige ticket straat om te kijken welke low hanging fruit punten wij al kunnen verbeteren.  
+- Met z'n drieën door de ticket straat heen gelopen om te kijken wat ons op viel en alvast de eerste ideeën/oplossingen er over geven. 
+
 #### Woensdag 19 mei
+- De volledige styling gedaan van de eerste pagina van de ticket straat.
+- Screen reader en toetsenbord onderzoek uitgetypt en issues ervoor aangemaakt.
+
 #### Vrijdag 22 mei
+- De volledige styling gedaan van de tweede pagina van de ticket straat. 
+
+#### Zondag 24 mei
