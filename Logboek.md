@@ -16,3 +16,7 @@
 - De volledige styling gedaan van de tweede pagina van de ticket straat. 
 
 #### Zondag 24 mei
+- De volledige styling gedaan van de derde pagina van de ticket straat. 
+- Een focus/hover bug opgelost die bij de rondleidingen component zat.
+- De terug knoppen wat netter gestyled.
+- De bestellingslijst gestyled voor de hele pagina. Nu blijft dat stukje altijd in beeld voor de gebruiker. 
