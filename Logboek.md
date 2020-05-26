@@ -22,9 +22,13 @@
 - De bestellingslijst gestyled voor de hele pagina. Nu blijft dat stukje altijd in beeld voor de gebruiker. 
 
 #### Maandag 26 mei
+- Eerste, echte bespreking met Q42
+- Aan de hand van de feedback uit het gesprek zijn we verder gegaan met overleggen wat de volgende stappen zijn en wat we nu willen en moeten doen. 
+- Individueel pagina's en flows uit geschetst over hoe we de ticket flow interessanter kunnen maken. 
+- Ook heb ik Vasilis vandaag nog gesproken alleen en in het team. 
 
 #### Dinsdag 27 mei
-- Ideeën overlegt met elkaar 
+- Ideeën besproken met elkaar. 
 - Aan de hand van alle ideeën, 1 concreet idee gemaakt. Deze hebben we ook in een hele simpele wireflow geplaatst.
-- Ik heb samen met Mohamad de routing veranderd van het project 
+- Ik heb samen met Mohamad de routing veranderd van het project. 
 - Ik heb gewerkt aan pagina drie (plan je bezoek) en aan pagina vier (extra opties) 
