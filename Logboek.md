@@ -20,3 +20,11 @@
 - Een focus/hover bug opgelost die bij de rondleidingen component zat.
 - De terug knoppen wat netter gestyled.
 - De bestellingslijst gestyled voor de hele pagina. Nu blijft dat stukje altijd in beeld voor de gebruiker. 
+
+#### Maandag 26 mei
+
+#### Dinsdag 27 mei
+- Ideeën overlegt met elkaar 
+- Aan de hand van alle ideeën, 1 concreet idee gemaakt. Deze hebben we ook in een hele simpele wireflow geplaatst.
+- Ik heb samen met Mohamad de routing veranderd van het project 
+- Ik heb gewerkt aan pagina drie (plan je bezoek) en aan pagina vier (extra opties) 
