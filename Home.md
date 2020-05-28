@@ -1,1 +1,10 @@
-Welcome to the meesterproef-1920 wiki!
+### Design review
+- [Design review deel 1](https://github.com/ManoukK/meesterproef-1920/wiki/Design-review-deel-1)
+
+### Code review
+- [Code review deel 1](https://github.com/ManoukK/meesterproef-1920/wiki/Code-review-deel-1)
+
+### Extra 
+- [Logboek](https://github.com/ManoukK/meesterproef-1920/wiki/Logboek)
+- [Debriefing](https://github.com/ManoukK/meesterproef-1920/wiki/Debriefing-ticketflow)
+- [Onderzoek met de screenreader](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Ticketflow-screen-reader-toetsenbord-onderzoek)
