@@ -32,3 +32,5 @@
 - Aan de hand van alle ideeën, 1 concreet idee gemaakt. Deze hebben we ook in een hele simpele wireflow geplaatst.
 - Ik heb samen met Mohamad de routing veranderd van het project. 
 - Ik heb gewerkt aan pagina drie (plan je bezoek) en aan pagina vier (extra opties) 
+
+#### Woensdag 28 mei
