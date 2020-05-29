@@ -34,3 +34,15 @@
 - Ik heb gewerkt aan pagina drie (plan je bezoek) en aan pagina vier (extra opties) 
 
 #### Woensdag 28 mei
+- Vandaag hebben we met z'n drieën aan de date picker gezeten en met name het technische gedeelte, dus dynamisch maanden, dagen en tijden terug krijgen. Vanaf mijn laptop gingen we eraan zitten zodat ik mee moest typen. Hierdoor leerde ik erg veel. Het werkte heel goed om zo met z'n drieën eraan te zitten en te bedenken hoe we stap voor stap dingen gingen oplossen. 
+- Ook had ik in de ochtend een code review met Janno. Dat ging goed!
+
+#### Donderdag 29 mei
+- Vandaag hadden we eigenlijk weer de hele dag aan de date picker gezeten. Hetzelfde hoe we dat gister hadden gedaan. Dat hebben we vandaag ook helemaal af gekregen!
+- Ik had vandaag een design review met Koop. Dat ging wel prima maar ik kreeg niet echt antwoord op mijn vraag maar misschien had ik ook een te brede vraag voor zo'n kort gesprekje. 
+
+#### Vrijdag 30 mei
+- In de ochtend hadden we een kort college over de meesterpoef zelf.
+- In de middag hadden we afgesproken met Q42. Zij hebben feedback gegeven op onze prototypes en gezien waar we nu in het proces zijn. 
+-In de ochtend tussen de afspraken door had ik wat quick fixes gemaakt in het design zodat het voor de presentatie wat mooier/beter eruit zag. 
+- Na het gesprek met Q42 hebben wij even samen gezeten en gekeken wat de volgende stappen worden, even gebrainstormd, nieuwe issues aangemaakt en hebben we een kleine planning gemaakt voor volgende week.
