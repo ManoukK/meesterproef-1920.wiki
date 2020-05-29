@@ -12,3 +12,4 @@ Het gesprek verliep dus heel positief en ze waren al helemaal verbaast dat we in
 
 #### Feedback van Q42 
 - GO WILD! Verander de stappen in de ticketflow, zet de componenten op andere plekken en doe dit vooral in de volgorde van wat jij denkt wat de gebruikers logisch vinden. 
+- Als tip/idee eventueel nadenken over hoe we voice kunnen implementeren.
