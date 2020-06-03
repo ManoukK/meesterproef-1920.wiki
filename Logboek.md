@@ -46,3 +46,8 @@
 - In de middag hadden we afgesproken met Q42. Zij hebben feedback gegeven op onze prototypes en gezien waar we nu in het proces zijn. 
 -In de ochtend tussen de afspraken door had ik wat quick fixes gemaakt in het design zodat het voor de presentatie wat mooier/beter eruit zag. 
 - Na het gesprek met Q42 hebben wij even samen gezeten en gekeken wat de volgende stappen worden, even gebrainstormd, nieuwe issues aangemaakt en hebben we een kleine planning gemaakt voor volgende week.
+
+#### Dinsdag 2 juni
+- Begonnen met het schrijven van de readme/design rationale over het concept, de opdracht, de problemen en de oplossingen.
+- Op de eerste pagina de input velden veranderd naar linkjes zodat gebruikers in een keer kunnen klikken.
+- Schetsen gepitcht en besproken met het team en tot een concreet ontwerp gekomen.
