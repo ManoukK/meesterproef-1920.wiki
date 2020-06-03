@@ -51,3 +51,4 @@
 - Begonnen met het schrijven van de readme/design rationale over het concept, de opdracht, de problemen en de oplossingen.
 - Op de eerste pagina de input velden veranderd naar linkjes zodat gebruikers in een keer kunnen klikken.
 - Schetsen gepitcht en besproken met het team en tot een concreet ontwerp gekomen.
+- Onderzoek gedaan naar welke dingen we van aria kunnen gebruiken in ons project. Hier heb ik ook een "spiekbrief" voor gemaakt
