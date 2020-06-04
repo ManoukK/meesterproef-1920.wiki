@@ -3,6 +3,7 @@
 
 ### Code review
 - [Code review deel 1](https://github.com/ManoukK/meesterproef-1920/wiki/Code-review-deel-1)
+- [Code review deel 2](https://github.com/ManoukK/meesterproef-1920/wiki/Code-review-deel-2)
 
 ### Proces review met Q42
 - [Proces review deel 1](https://github.com/ManoukK/meesterproef-1920/wiki/Proces-review-met-Q42-deel-1)
