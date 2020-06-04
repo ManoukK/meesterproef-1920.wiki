@@ -52,3 +52,9 @@
 - Op de eerste pagina de input velden veranderd naar linkjes zodat gebruikers in een keer kunnen klikken.
 - Schetsen gepitcht en besproken met het team en tot een concreet ontwerp gekomen.
 - Onderzoek gedaan naar welke dingen we van aria kunnen gebruiken in ons project. Hier heb ik ook een "spiekbrief" voor gemaakt
+
+#### Woensdag 3 juni
+- Code review bij Janno.
+- Met css zondag achteraan proberen te zetten met order (lukte niet). 
+- De html gecheckt en aangepast op semantiek.
+- Begonnen met aria en toegankelijkheid.
