@@ -13,4 +13,5 @@
 ### Extra 
 - [Logboek](https://github.com/ManoukK/meesterproef-1920/wiki/Logboek)
 - [Debriefing](https://github.com/ManoukK/meesterproef-1920/wiki/Debriefing-ticketflow)
-- [Onderzoek met de screenreader](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Ticketflow-screen-reader-toetsenbord-onderzoek)
+- [Onderzoek met de screenreader](https://github.com/ManoukK/meesterproef-1920/wiki/Ticketflow-screen-reader-toetsenbord-onderzoek)
+- [Onderzoek met de screenreader](https://github.com/ManoukK/meesterproef-1920/wiki/Ticketflow-screen-reader-toetsenbord-onderzoek)
