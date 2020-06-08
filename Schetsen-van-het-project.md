@@ -15,3 +15,6 @@ Wij hadden de groepssamenstelling, waar je jouw tickets kiest op pagina 2, nog i
 ![ticketgroepComponent2](https://user-images.githubusercontent.com/45541885/84010745-62ad1700-a975-11ea-9302-4217014ffee9.jpg)
 
 ### Focus en hover schetsen (in week 3)
+Ik wilde wat meer doen met de focus en de hover en hiervoor heb ik een aantal schetsen gemaakt. Ik wilde er vooral voorzorgen dat er verschillen waren tussen de hover en de focus. Deze tip kreeg ik mee van Vasilis. Ik begon in codepen te spelen maar al snel stapte ik over naar het project omdat je het dan beter in de context ziet staan. Hierdoor kreeg ik al snel een beeld wat wel werkte en paste en wat niet. 
+
+![hover-focusSchetsen](https://user-images.githubusercontent.com/45541885/84011807-f29f9080-a976-11ea-847c-8cc755660470.jpg)
