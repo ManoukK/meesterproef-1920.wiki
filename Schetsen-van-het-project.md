@@ -6,3 +6,12 @@ In de eerste week kregen we als feedback dat we best een andere flow mochten bed
 ![ticketflow1](https://user-images.githubusercontent.com/45541885/84009379-75bee780-a973-11ea-9c3b-7a83fcde48cf.jpg)
 
 ![ticketflow2](https://user-images.githubusercontent.com/45541885/84009386-7788ab00-a973-11ea-802b-9185ffdf536a.jpg)
+
+### Groepssamenstelling component schetsen (in week 3)
+Wij hadden de groepssamenstelling, waar je jouw tickets kiest op pagina 2, nog in en tabel staan. Dit wilde we anders doen omdat een tabel best lastig is voor de screenreader. We wilde graag een ander ontwerp voor deze tickets en spraken weer met iedereen af om individueel te schetsen en deze later te bespreken. Ik vond het heel moeilijk om van het huidige design af te stappen en ik ben me op een gegeven moment gaan focussen op de knoppen want ook deze zijn bij het Rijksmuseum niet erg duidelijk. 
+
+![ticketgroepComponent1](https://user-images.githubusercontent.com/45541885/84010738-60e35380-a975-11ea-8874-f6dc22dbbf6f.jpg)
+
+![ticketgroepComponent2](https://user-images.githubusercontent.com/45541885/84010745-62ad1700-a975-11ea-9302-4217014ffee9.jpg)
+
+### Focus en hover schetsen (in week 3)
