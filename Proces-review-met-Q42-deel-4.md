@@ -1,4 +1,5 @@
 > Vrijdag 5 juni
+
 Het gesprek met Q42 ging erg goed! We hadden een aantal aanpassingen gedaan sinds het vorige gesprek die we lieten zien. We lieten de flow zien als javascript uit viel dus hoe en wat we allemaal opvangen in de server mocht iemand geen javascript aan hebben staan. We lieten de verschillende hovers en focus animaties/stijlen zien en we lieten de nieuwe ticket pagina zien. Deze pagina had eerst een tabel met alle tickets erin en deze hebben we veranderd naar verschillende article blokjes. 
 
 We kregen veel goede feedback punten. Allereerst vonden ze het heel goed en interessant dat we na hadden gedacht als er geen javascript was.
