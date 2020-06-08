@@ -17,3 +17,4 @@
 - [Debriefing](https://github.com/ManoukK/meesterproef-1920/wiki/Debriefing-ticketflow)
 - [Onderzoek met de screenreader](https://github.com/ManoukK/meesterproef-1920/wiki/Ticketflow-screen-reader-toetsenbord-onderzoek)
 - [Wat we kunnen gebruiken wat betreft toegankelijkheid](https://github.com/ManoukK/meesterproef-1920/wiki/Wat-kunnen-wij-gebruiken-om-het-toegankelijker-te-maken-(met-aria))
+- [Gemaakte schetsen voor dit project](https://github.com/ManoukK/meesterproef-1920/wiki/Schetsen-van-het-project)
