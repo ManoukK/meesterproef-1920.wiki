@@ -1,5 +1,6 @@
 ### Design review
 - [Design review deel 1](https://github.com/ManoukK/meesterproef-1920/wiki/Design-review-deel-1)
+- [Design review deel 2](https://github.com/ManoukK/meesterproef-1920/wiki/Design-review-deel-2)
 
 ### Code review
 - [Code review deel 1](https://github.com/ManoukK/meesterproef-1920/wiki/Code-review-deel-1)
