@@ -58,3 +58,25 @@
 - Met css zondag achteraan proberen te zetten met order (lukte niet). 
 - De html gecheckt en aangepast op semantiek.
 - Begonnen met aria en toegankelijkheid.
+
+#### Donderdag 4 juni
+
+#### Vrijdag 5 juni
+
+#### Maandag 8 juni
+- Voortgangsgesprekje met Vasilis.
+- Begonnen met het maken van een testplan
+
+#### Dinsdag 9 juni 
+- Afspraak met Hannes gemaakt om morgen te testen. 
+- Testplan af gemaakt.
+
+#### Woensdag 10 juni
+- Code review met Janno.
+- Testen met Hannes.
+- Alle feedback van Hannes besproken met elkaar en deze gelijk met z'n drieën opgelost. 
+
+#### Donderdag 11 juni
+- Design review met Vasilis
+- Testen met 
+
