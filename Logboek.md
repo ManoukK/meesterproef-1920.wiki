@@ -60,16 +60,27 @@
 - Begonnen met aria en toegankelijkheid.
 
 #### Donderdag 4 juni
+- Code review bij Vasilis.
+- Schetsen gemaakt voor de focus en hover stylen/animaties.
+- Animaties toegevoegd bij de hover en focus. 
+- Focus en hover met styling onderscheid gemaakt van elkaar. 
+
 
 #### Vrijdag 5 juni
+- Gesprek met Q42 (en Rijksmuseum).
+- De styling van de animaties afgemaakt.
+- Onderzoek gedaan naar reduce motion en hoe ik dat het beste kan aanpakken in het project.
 
 #### Maandag 8 juni
 - Voortgangsgesprekje met Vasilis.
-- Begonnen met het maken van een testplan
+- Begonnen met het maken van een testplan.
+- Reduce motion toegevoegd.
 
 #### Dinsdag 9 juni 
 - Afspraak met Hannes gemaakt om morgen te testen. 
 - Testplan af gemaakt.
+- Samen met Mohamad ARIA toegevoegd in de code. 
+- Ervoor gezorgd dat de focus altijd centraal blijft. 
 
 #### Woensdag 10 juni
 - Code review met Janno.
@@ -78,5 +89,5 @@
 
 #### Donderdag 11 juni
 - Design review met Vasilis
-- Testen met 
+- Testen met Rogier
 
