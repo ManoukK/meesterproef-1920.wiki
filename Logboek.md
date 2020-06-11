@@ -75,6 +75,7 @@
 - Voortgangsgesprekje met Vasilis.
 - Begonnen met het maken van een testplan.
 - Reduce motion toegevoegd.
+- Styling op hover en focus gezet voor als de reduce motion aan staat.
 
 #### Dinsdag 9 juni 
 - Afspraak met Hannes gemaakt om morgen te testen. 
