@@ -17,6 +17,12 @@ Welkom bij mijn wiki! Hier vind je alle documentatie van het project wat ik tuss
 - [Proces review deel 4](https://github.com/ManoukK/meesterproef-1920/wiki/Proces-review-met-Q42-deel-4)
 - [Proces review deel 5](https://github.com/ManoukK/meesterproef-1920/wiki/Proces-review-met-Q42-deel-5)
 
+### Testen
+- [Het testplan](https://github.com/ManoukK/meesterproef-1920/wiki/Test-plan:-Rijksmuseum-ticketflow)
+- [Testen met Hannes](https://github.com/ManoukK/meesterproef-1920/wiki/Testen-met-Hannes)
+- [Testen met Roger](https://github.com/ManoukK/meesterproef-1920/wiki/Testen-met-Roger)
+- [Testen met Jesse](https://github.com/ManoukK/meesterproef-1920/wiki/Testen-met-Jesse)
+
 ### Extra 
 - [Logboek](https://github.com/ManoukK/meesterproef-1920/wiki/Logboek)
 - [Debriefing](https://github.com/ManoukK/meesterproef-1920/wiki/Debriefing-ticketflow)
