@@ -1,3 +1,5 @@
+Welkom bij mijn wiki! Hier vind je alle documentatie van het project wat ik tussendoor heb bij gehouden. Mijn uiteindelijke en complete product biografie kan je lezen in de readme van deze repo. 
+
 ### Design review
 - [Design review deel 1](https://github.com/ManoukK/meesterproef-1920/wiki/Design-review-deel-1)
 - [Design review deel 2](https://github.com/ManoukK/meesterproef-1920/wiki/Design-review-deel-2)
