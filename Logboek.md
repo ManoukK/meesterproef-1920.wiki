@@ -86,9 +86,52 @@
 #### Woensdag 10 juni
 - Code review met Janno.
 - Testen met Hannes.
-- Alle feedback van Hannes besproken met elkaar en deze gelijk met z'n drieën opgelost. 
+- Alle feedback van Hannes besproken met elkaar.
+- Plus en min buttons onzichtbaar gemaakt door er divs van te maken. 
+- Linkjes naar volgende en vorige stappen duidelijker vermeld met aria labels. 
+- In de date picker gebruik gemaakt van feedforward door aan te kondigen met een aria label hoeveel opties er zijn. 
+- Acties met de screen reader en aria labels vermeld. (Bijvoorbeeld "klik hier", navigeer met de pijltjes toetsen")
+- Informatie button naar div gezet en met een aria label ervoor gezorgd dat de informatie erin word voorgelezen. 
+- Prijzen en totaal prijzen duidelijker en logischer laten voorlezen. 
+- Skip navigatie knop toegevoegd in de navigatie. 
 
 #### Donderdag 11 juni
-- Design review met Vasilis
-- Testen met Rogier
+- Design review met Vasilis.
+- Testen met Rogier.
+- test resultaten van Roger besproken en issues aangemaakt. 
+- De samenvatting van de tweede stap beter omschrijven. 
+- Samen met Mohamad gekeken naar of alles met de tab bereikbaar is. Dit is niet het geval en je moet bij radio buttons navigeren met de pijltjes. 
+- Date picker aangeven dat je uit bepaalde opties kiest ipv dat je vrij bent om te kiezen. 
+- Selecteren met enter mogelijk gemaakt. 
+- Bug in de navigatie opgelost. 
 
+#### Vrijdag 12 juni
+- Proces gesprek met Q42 
+- Kleine screenreader "problemen" opgelost oor duidelijkere aria labels. 
+
+#### Maandag 15 juni
+- Laatste coaching gesprek met Vasilis. 
+- Documentatie geschreven, ReadMe & design rationale. 
+- Stap 2 stylen voor elke flow/groepskeuze. (Dit ging met name om de flow voor als je alleen komt)
+
+#### Dinsdag 16 juni
+- Documentatie geschreven, ReadMe & design rationale. 
+- Testen met Jesse. 
+- Testresultaten besproken. Ook al was het meer een positieve bevestiging van ons prototype. 
+
+#### Woensdag 17 juni
+- Opname van de screen reader gemaakt voor de presentatie.
+- Footer netjes gemaakt zodat het wat meer lijkt op de footer van het Rijksmuseum. 
+- Presentatie gemaakt voor morgen.
+- Error gefixed van babel. De hele master moest weer terug gezet worden naar een paar stappen terug. Hier heeft Kris ons mee geholpen. 
+
+#### Donderdag 18 juni
+- Eind presentatie voorbereid en besproken.
+- Eind presentatie voor Q42 en het Rijksmuseum.
+- Laatste documentatie punten afgemaakt. 
+
+#### Vrijdag 19 juni
+- Eind gesprek met Q42 en Vasilis.
+- Eind presentatie besproken met Mohamad en Wouter.
+- Eind presentatie voor de klas.
+- Eind borrel op het Q42 eiland. 
